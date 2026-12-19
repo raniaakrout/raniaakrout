@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/-rania--akrout-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://portfolio-rjh2tc5zp-raniaakrout12345-5448s-projects.vercel.app/en)
+[![Portfolio](https://img.shields.io/badge/-rania--akrout-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://portfolio-five-hazel-13.vercel.app/fr)
 
 [![Email](https://img.shields.io/badge/-Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rania.akrout@eniso.u-sousse.tn)
 
